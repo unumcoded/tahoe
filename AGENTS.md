@@ -105,3 +105,12 @@ The block is a copy from [agent-workflows](https://github.com/HashimTheArab/agen
 - Require green mandatory checks and, where used, Review record on the current head before readiness or merge. Only review tooling writes a clean SHA. Only the owner writes `owner-accepted`. Before handoff or any approval or review request, send **Independent reviewer status** in chat (reviewers, fallback, SHA, counts, fixes and verifiers, required CI and Review record). Include the **Finding / Status / Was it right?** table even if empty. Cover prior risks, repeats and bots with verdicts and evidence. Ask questions last. Finish required device checks before release.
 - End the PR body with a `Built by` line naming every builder’s agent and model.
 <!-- agents-block:end -->
+
+
+## Tahoe Branding & Workflow Rules
+
+- **Недоторканність ліцензійних файлів**: Категорично заборонено змінювати або видаляти файли `LICENSE` та `THIRD_PARTY_NOTICES.md`. Атрибуція до авторів Cinnabar зберігається без змін.
+- **Заборона сліпих масових замін**: Заборонено виконувати "Replace All" за назвою Cinnabar без попереднього ретельного аудиту кожної входження, щоб не порушити роботу мережевих протоколів, сервісів чи внутрішніх контрактів рушія.
+- **Робота виключно у функціональних гілках**: Будь-які зміни вносяться тільки у відповідні гілки (наприклад, `rebrand/tahoe`). Прямі зміни та пуші в гілку `main` заборонені.
+- **Верифікація кожної зміни**: Перед фіксацією будь-яких правок обов'язково перевіряти `git diff` та виконувати перевірку збірки проєкту, гарантуючи стабільність рушія.
+
