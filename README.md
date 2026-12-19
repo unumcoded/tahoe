@@ -1,23 +1,19 @@
-# Cinnabar
+# Tahoe (unumcoded/tahoe)
 
 > NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
-> Cinnabar is an independent client compatible with Minecraft: Bedrock Edition. Minecraft is a
-> trademark of Microsoft Corporation; its code and assets belong to Mojang and Microsoft under the
-> [Minecraft EULA](https://www.minecraft.net/eula).
+> Tahoe is an independent client compatible with Minecraft: Bedrock Edition, built as a fork of the open-source **Cinnabar** engine (`cinnabar-mc/cinnabar`). Minecraft is a trademark of Microsoft Corporation; its code and assets belong to Mojang and Microsoft under the [Minecraft EULA](https://www.minecraft.net/eula).
 
 > [!WARNING]
-> Cinnabar is a non-vanilla client and still in development. Its movement and combat may not yet
+> Tahoe is a non-vanilla client and still in development. Its movement and combat may not yet
 > match the official client exactly, so server anticheats may flag you and some servers may ban
 > you. Play on servers at your own risk.
 
-A Minecraft: Bedrock Edition client written from scratch in Rust. It plays on real servers, Realms
-and friends' worlds with vanilla behaviour, and it's built to run much faster than the official
-client.
+A minimalist, native Minecraft: Bedrock Edition client for macOS (optimized for Apple Silicon M4) developed by **unumcoded**, based on the Cinnabar engine. It plays on real servers, Realms and friends' worlds with vanilla behaviour, featuring a clean monochrome visual design.
 
 [![Discord](https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white)](https://discord.gg/MeEz7BEHcM)
-[![Website](https://img.shields.io/badge/Website-cinnabar.gg-B22222)](https://cinnabar.gg/)
+[![Upstream Cinnabar](https://img.shields.io/badge/Upstream-Cinnabar-blue)](https://github.com/cinnabar-mc/cinnabar)
 
-<img width="1282" height="752" alt="Cinnabar in game" src="https://github.com/user-attachments/assets/ca040799-e00e-4a6e-85f8-a0e28af6ea72" />
+<img width="1282" height="752" alt="Tahoe in game" src="https://github.com/user-attachments/assets/ca040799-e00e-4a6e-85f8-a0e28af6ea72" />
 
 | | |
 | --- | --- |

@@ -1,9 +1,9 @@
-//! Original Cinnabar launcher shell.
+//! Original Tahoe launcher shell.
 //!
 //! The layout borrows the information hierarchy of polished Java clients—one
 //! persistent navigation system, compact multiplayer rows, and social data in
 //! context—while keeping a restrained, rectangular visual identity built from
-//! Cinnabar's own tokens and the server artwork supplied by Bedrock services.
+//! Tahoe's own tokens and the server artwork supplied by Bedrock services.
 
 #![allow(clippy::too_many_arguments)]
 
