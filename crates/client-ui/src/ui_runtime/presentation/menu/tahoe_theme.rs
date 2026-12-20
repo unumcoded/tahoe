@@ -78,3 +78,14 @@ pub(super) const fn palette(style: UiStyle) -> Palette {
         UiStyle::Vanilla => VANILLA_PALETTE,
     }
 }
+
+pub(super) fn active_style() -> UiStyle {
+    match std::env::var("TAHOE_UI_STYLE").as_deref() {
+        Ok("vanilla") | Ok("Vanilla") => UiStyle::Vanilla,
+        _ => UiStyle::Tahoe,
+    }
+}
+
+pub(super) fn active_palette() -> Palette {
+    palette(active_style())
+}
