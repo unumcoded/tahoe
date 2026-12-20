@@ -55,7 +55,7 @@ pub(super) fn append_menu_nodes(
         next_id,
         solid_page,
         rect(0.0, 0.0, width, height)?,
-        CANVAS,
+        tahoe_theme::active_palette().canvas,
     );
 
     let content = if matches!(
@@ -244,7 +244,7 @@ fn append_shell(
         next_id,
         solid_page,
         rect(0.0, 0.0, width, TOP_BAR_HEIGHT)?,
-        TOP_BAR,
+        tahoe_theme::active_palette().top_bar,
     );
     text(
         nodes,
@@ -256,7 +256,7 @@ fn append_shell(
         product_title.unwrap_or(&launcher::PRODUCT_NAME.to_ascii_uppercase()),
         [SPACE_LG, 21.0],
         210.0,
-        ACCENT,
+        tahoe_theme::active_palette().accent,
     )?;
     text(
         nodes,
@@ -357,7 +357,7 @@ fn append_shell(
                 SPACE_MD + SIDEBAR_WIDTH,
                 sidebar_top + sidebar_height,
             )?,
-            SIDEBAR,
+            tahoe_theme::active_palette().sidebar,
         );
         for (index, (screen, label)) in nav_items().into_iter().enumerate() {
             nav_button(
@@ -505,14 +505,14 @@ fn append_toast(
         next_id,
         solid_page,
         rect(left, top, left + width, panel_bottom)?,
-        PANEL_RAISED,
+        tahoe_theme::active_palette().panel_raised,
     );
     solid(
         nodes,
         next_id,
         solid_page,
         rect(left, top, left + 4.0, panel_bottom)?,
-        ACCENT,
+        tahoe_theme::active_palette().accent,
     );
     if let Some((visible_message, _)) = fitted {
         text(
@@ -525,7 +525,7 @@ fn append_toast(
             visible_message,
             [left + SPACE_MD, top + TEXT_TOP_PADDING],
             text_width,
-            TEXT,
+            tahoe_theme::active_palette().text,
         )?;
     }
     Ok(())
@@ -646,7 +646,7 @@ fn append_dialog(
             left + panel_width - 2.0,
             top + panel_height - 2.0,
         )?,
-        PANEL,
+        tahoe_theme::active_palette().panel,
     );
     let shader_removal = matches!(
         dialog,
@@ -734,7 +734,7 @@ fn append_dialog(
         title,
         [left + SPACE_LG, top + SPACE_LG],
         panel_width - SPACE_LG * 2.0,
-        TEXT,
+        tahoe_theme::active_palette().text,
     )?;
     text(
         nodes,
