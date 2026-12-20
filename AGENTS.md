@@ -114,3 +114,8 @@ The block is a copy from [agent-workflows](https://github.com/HashimTheArab/agen
 - **Робота виключно у функціональних гілках**: Будь-які зміни вносяться тільки у відповідні гілки (наприклад, `rebrand/tahoe`). Прямі зміни та пуші в гілку `main` заборонені.
 - **Верифікація кожної зміни**: Перед фіксацією будь-яких правок обов'язково перевіряти `git diff` та виконувати перевірку збірки проєкту, гарантуючи стабільність рушія.
 
+
+## Upstream Sync & Backup Policy
+- Before major milestones (UI waves, mod integration, packaging), create a backup Git tag (`backup/<milestone>`) and push it to `origin`.
+- Never merge `upstream/main` directly into `rebrand/tahoe`.
+- Always run `./scripts/sync-upstream.sh`, inspect the report in `docs/upstream-reports/`, test in a temporary branch `sync/upstream-YYYY-MM-DD`, and verify with `cargo check --tests`.
