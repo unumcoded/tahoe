@@ -70,24 +70,7 @@ fn draw_layout(
         logo_left + logo_width,
         group_top + logo_height,
     ];
-    if let Some(icon) = canvas.title_artwork {
-        canvas.icon_ref(icon, logo_bounds)?;
-    } else {
-        canvas.text_centred(
-            launcher::PRODUCT_NAME,
-            logo_bounds,
-            super::theme::HEADER3,
-            TEXT,
-            false,
-        )?;
-    }
-    let top = group_top + logo_height + gap;
-    let bottom = top + height;
-    let action_right = if compact {
-        left + width
-    } else {
-        left + width * 0.59
-    };
+    // Logo hidden until Figma Tahoe assets are ready.
     let screen = canvas.begin_focus_region(
         focus::SCREEN,
         [
