@@ -71,6 +71,13 @@ fn draw_layout(
         group_top + logo_height,
     ];
     // Logo hidden until Figma Tahoe assets are ready.
+    let top = group_top + logo_height + gap;
+    let bottom = top + height;
+    let action_right = if compact {
+        left + width
+    } else {
+        left + width * 0.59
+    };
     let screen = canvas.begin_focus_region(
         focus::SCREEN,
         [
