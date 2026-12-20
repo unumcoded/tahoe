@@ -17,6 +17,8 @@ use ui_engine::text_metrics::TextMetrics;
 mod components;
 mod screens;
 mod tokens;
+#[allow(dead_code)]
+mod tahoe_theme;
 
 use components::{button, solid, text};
 use tokens::*;
