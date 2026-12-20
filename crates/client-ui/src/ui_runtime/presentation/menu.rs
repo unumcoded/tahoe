@@ -458,7 +458,7 @@ fn nav_button(
                 position[1] + TOUCH_CONTROL_HEIGHT,
             )?
         };
-        solid(nodes, next_id, solid_page, indicator, ACCENT);
+        solid(nodes, next_id, solid_page, indicator, tahoe_theme::active_palette().accent);
     }
     Ok(())
 }
