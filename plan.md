@@ -65,6 +65,19 @@ treating an inherited entry as new work. Missing acceptance evidence means a fea
 is not fully qualified; it does not mean the feature is unimplemented. This cleanup
 closes no gate and provides no new runtime or performance evidence.
 
+## Offline gameplay replay
+
+A setting keeps a rolling camera timeline on desktop, and F10 or the game menu
+saves it with nearby terrain. The Replays menu lists, opens and deletes clips.
+The separate offline editor has an on-screen timeline, free flight, playback
+speed, temporary camera keyframes, sky adjustments and an optional shader pack,
+with mouse, touch and keyboard input. Desktop export supports silent landscape
+and vertical MP4 at a fixed frame rate with FFmpeg. World changes over time,
+actors, chat and coordinates with their visibility options, audio, custom-pack
+fidelity, terrain beyond the saved area, saved edits, moving the free camera by
+touch, opening and exporting on mobile, and device qualification remain
+incomplete.
+
 ## Phase 0 — End-to-end acceptance
 
 - [ ] Complete a sustained streamed-world acceptance run: join, move at speed, and
@@ -616,6 +629,13 @@ independent. Full also bobs the native third-person cameras, while hurt, death a
 hand effects stay first-person; the vanilla `third_person` preset's `minecraft:camera_player_bob`
 component, which would also carry hurt and death camera motion, is not yet confirmed (incomplete).
 In-world rendered acceptance evidence for this client option remains outstanding.
+
+The Cinnabar spectator camera follows a selected remote player's streamed position
+and head rotation. Attack selects the player under the crosshair, and Sneak returns
+to free flight. The local body stays where it was, so the view ends once the watched
+player leaves the server's tracking range.
+Real-GPU rendering, remote servers and sneaking, swimming or gliding targets remain
+unverified.
 
 Historical movement acceptance scope includes sprint/double-tap/toggle timing, forced
 sneak/crawl, mode entry/exit, flight, swimming/gliding, liquid correction and scaffolding
